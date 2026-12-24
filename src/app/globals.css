@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --brand-orange: #fe741f;
+  --brand-blue: #2934bc;
+  --brand-navy: #111827;
+  --brand-bg: #f7f8fc;
+  --brand-surface: #ffffff;
+  --brand-muted: #6b7280;
+  --brand-border: #e5e7eb;
+}
+
+@theme inline {
+  --color-brand-orange: var(--brand-orange);
+  --color-brand-blue: var(--brand-blue);
+  --color-brand-navy: var(--brand-navy);
+  --color-brand-bg: var(--brand-bg);
+  --color-brand-surface: var(--brand-surface);
+  --color-brand-muted: var(--brand-muted);
+  --color-brand-border: var(--brand-border);
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--brand-bg);
+  color: var(--brand-navy);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle Swiss editorial grid pattern */
+.bg-swiss-grid {
+  background-size: 48px 48px;
+  background-image:
+    linear-gradient(to right, rgba(41, 52, 188, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(41, 52, 188, 0.045) 1px, transparent 1px);
+}
+
+.bg-swiss-grid-dark {
+  background-size: 48px 48px;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+}
+
+::selection {
+  background-color: rgba(254, 116, 31, 0.2);
+  color: #111827;
+}
